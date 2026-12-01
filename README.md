@@ -24,7 +24,10 @@ Erika Rossana Llanes Castro
 - `public/` → páginas accesibles (DocumentRoot en Docker)
 - `sql/` → scripts SQL (estructura, seed, usuarios)
 - `scripts/` → utilidades (generar hashes)
-
+## Página web desplegada
+1. Abre <https://proyectodaw-production-177d5a45.up.railway.app/login.php>
+2.  Login: **admin** / **password**
+   
 ## Uso local con XAMPP
 1. Inicia **Apache** y **MySQL** desde el panel de XAMPP.
 2. Copia la carpeta `proyectoDAW/` dentro de `C:\xampp\htdocs\`.
@@ -33,7 +36,7 @@ Erika Rossana Llanes Castro
    - `sql/02_datos_prueba.sql`
    - `sql/03_usuarios.sql`
 4. Abre <http://localhost/proyectoDAW/public/login.php>
-5. Login: **admin** / **password**
+7. Login: **admin** / **password**
 
 ## Uso local con Docker
 ```bash
