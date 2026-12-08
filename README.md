@@ -9,7 +9,7 @@ Facultad de Matemáticas · UADY
 - Henry Javier Llama Dzib
 
 ## Docente
-Erika Rossana Llanes Castro
+Dr. Michel García García
 
 ## Stack
 - PHP 8.2 + Apache (XAMPP o Docker)
